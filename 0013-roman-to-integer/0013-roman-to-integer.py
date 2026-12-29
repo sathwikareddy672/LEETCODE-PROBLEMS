@@ -6,11 +6,8 @@ class Solution:
             if roman[s[i]]<roman[s[i+1]]:
                 output-=roman[s[i]]
             else:
-                 output+=roman[s[i]]
-        output += roman[s[-1]]
+                output+=roman[s[i]]
+        output+=roman[s[-1]]
         return output
-                
-
-
 
         
